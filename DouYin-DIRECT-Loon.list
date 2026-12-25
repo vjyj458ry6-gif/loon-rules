@@ -1,0 +1,104 @@
+# NAME: DouYin-DIRECT (国内抖音直连)
+# FOR: Loon [Remote Rule] / 规则集导入，策略选 DIRECT
+# NOTE: 不含 TikTok 国际版域名；若同时用 TikTok，不要再加 DOMAIN-KEYWORD,aweme
+# UPDATED: 2026-12-25
+
+# ===== 兜底关键词（新 CDN 子域也能命中）=====
+DOMAIN-KEYWORD,douyin
+DOMAIN-KEYWORD,toutiao
+DOMAIN-KEYWORD,awememusicpgc
+
+# ===== 主站 / API / 登录 / 评论 / 推荐流 =====
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,iesdouyin.com
+DOMAIN-SUFFIX,iesdouyin.net
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,amemv.cn
+DOMAIN-SUFFIX,amemv.net
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,isnssdk.com
+DOMAIN-SUFFIX,zijieapi.com
+DOMAIN-SUFFIX,bytedance.com
+DOMAIN-SUFFIX,bytedanceapi.com
+DOMAIN-SUFFIX,toutiao.com
+DOMAIN-SUFFIX,toutiaoapi.com
+DOMAIN-SUFFIX,ixigua.com
+DOMAIN-SUFFIX,ixiguavideo.com
+
+# ===== 图片 / 头像 / 封面 / 评论区图片（加载慢的重点）=====
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,idouyinpic.com
+DOMAIN-SUFFIX,douyinstatic.com
+DOMAIN-SUFFIX,idouyinstatic.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,pstatp.com
+DOMAIN-SUFFIX,toutiaoimg.com
+DOMAIN-SUFFIX,toutiaostatic.com
+DOMAIN-SUFFIX,ecombdimg.com
+DOMAIN-SUFFIX,ecombdstatic.com
+DOMAIN-SUFFIX,zijieimg.com
+DOMAIN-SUFFIX,zijiecdn.com
+DOMAIN-SUFFIX,bytecdn.cn
+DOMAIN-SUFFIX,bytecdn.com
+DOMAIN-SUFFIX,byted-static.com
+DOMAIN-SUFFIX,bdxiguaimg.com
+DOMAIN-SUFFIX,bdxiguastatic.com
+DOMAIN-SUFFIX,huoshanimg.com
+DOMAIN-SUFFIX,huoshanstatic.com
+DOMAIN-SUFFIX,ihuoshanimg.com
+DOMAIN-SUFFIX,bytemaimg.com
+DOMAIN-SUFFIX,qznovelpic.com
+DOMAIN-SUFFIX,qznovelstatic.com
+
+# ===== 视频 / 直播 / 音乐 =====
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,idouyinvod.com
+DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,douyinliving.com
+DOMAIN-SUFFIX,douyinvideo.net
+DOMAIN-SUFFIX,douyinshortvideo.com
+DOMAIN-SUFFIX,douyinmusicvideo.com
+DOMAIN-SUFFIX,douyinmusicclips.com
+DOMAIN-SUFFIX,bytefcdn.com
+DOMAIN-SUFFIX,bytefcdnrd.com
+DOMAIN-SUFFIX,volccdn.com
+DOMAIN-SUFFIX,volcvod.com
+DOMAIN-SUFFIX,zjcdn.com
+DOMAIN-SUFFIX,toutiaocdn.com
+DOMAIN-SUFFIX,toutiaovod.com
+DOMAIN-SUFFIX,bdxiguavod.com
+DOMAIN-SUFFIX,huoshanvod.com
+DOMAIN-SUFFIX,ihuoshanvod.com
+DOMAIN-SUFFIX,ecombdvod.com
+DOMAIN-SUFFIX,bytedancevod.com
+DOMAIN-SUFFIX,qznovelvod.com
+DOMAIN-SUFFIX,toscdn.com
+DOMAIN-SUFFIX,bytetos.com
+DOMAIN-SUFFIX,ibytedtos.com
+DOMAIN-SUFFIX,byteeffecttos.com
+DOMAIN-SUFFIX,bytegecko.com
+
+# ===== 电商 / 活动 / 小程序 =====
+DOMAIN-SUFFIX,douyinec.com
+DOMAIN-SUFFIX,jinritemai.com
+DOMAIN-SUFFIX,ecombdapi.com
+DOMAIN-SUFFIX,ecom-lightapp.com
+DOMAIN-SUFFIX,douyinact.com
+DOMAIN-SUFFIX,douyinact.net
+
+# ===== 调度 / HTTPDNS / 基础设施 =====
+DOMAIN-SUFFIX,bytednsdoc.com
+DOMAIN-SUFFIX,bytedns.net
+DOMAIN-SUFFIX,bytedns1.com
+DOMAIN-SUFFIX,bytedns2.com
+DOMAIN-SUFFIX,bdgslb.com
+DOMAIN-SUFFIX,bytegslb.com
+DOMAIN-SUFFIX,zjgslb.com
+DOMAIN-SUFFIX,volces.com
+DOMAIN-SUFFIX,volcengine.com
+DOMAIN-SUFFIX,bytecdntp.com
+DOMAIN-SUFFIX,zijieurl.com
+DOMAIN-SUFFIX,bytehwm.com
+DOMAIN-SUFFIX,bytescm.com
+DOMAIN-SUFFIX,bytegoofy.com
+DOMAIN-SUFFIX,ibytedapm.com
