@@ -1,0 +1,23 @@
+# NAME: Muse (Meta Muse 分流)
+# FOR: Loon [Remote Rule] / 远程规则导入，策略选 ai（或你想让 Muse 走的策略组）
+# NOTE: 只含 Muse / Meta AI 相关域名，不含 facebook.com、instagram.com、whatsapp.com，不会把 FB/IG/WA 一起带走
+# UPDATED: 2026-12-27
+
+# ===== Muse 主站 / App 接口 =====
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
+
+# ===== Meta AI / Muse 后端与用户内容 =====
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,ecto1usercontent.com
+
+# ===== Meta 账号登录（auth.meta.com 等，与主站同出口避免会话分裂）=====
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,atmeta.com
+
+# ===== Meta OHTTP 中继 =====
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
